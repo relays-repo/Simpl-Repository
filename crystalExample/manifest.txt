@@ -1,2 +1,4 @@
-manifest text goes here
-test
+1.0.0
+Repo Test
+This file was downloaded from the Repository!
+noStop
