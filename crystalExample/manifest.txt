@@ -1,0 +1,2 @@
+manifest text goes here
+test
