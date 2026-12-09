@@ -1,0 +1,4 @@
+1.0.0
+BeamNG
+A way to launch BeamNG from Simpl
+noStop
