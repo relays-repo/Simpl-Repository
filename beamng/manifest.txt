@@ -2,3 +2,4 @@
 BeamNG
 A way to launch BeamNG from Simpl
 noStop
+Relay
