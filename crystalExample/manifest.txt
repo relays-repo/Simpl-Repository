@@ -3,3 +3,5 @@ Repo Test
 This file was downloaded from the Repository!
 noStop
 Relay
+1.0.0
+repo
