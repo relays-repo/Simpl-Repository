@@ -3,3 +3,5 @@ BeamNG
 A way to launch BeamNG from Simpl
 noStop
 Relay
+1.0.0
+repo
